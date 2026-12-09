@@ -3,6 +3,7 @@
 [![build](https://github.com/FatjonHani/ustp-cicd-ws2026/actions/workflows/build.yml/badge.svg?event=push)](https://github.com/FatjonHani/ustp-cicd-ws2026/actions/workflows/build.yml?query=event%3Apush)
 [![publish](https://github.com/FatjonHani/ustp-cicd-ws2026/actions/workflows/publish.yml/badge.svg)](https://github.com/FatjonHani/ustp-cicd-ws2026/actions/workflows/publish.yml)
 [![release](https://github.com/FatjonHani/ustp-cicd-ws2026/actions/workflows/release.yml/badge.svg)](https://github.com/FatjonHani/ustp-cicd-ws2026/actions/workflows/release.yml)
+[![spellcheck](https://github.com/FatjonHani/ustp-cicd-ws2026/actions/workflows/spellcheck.yml/badge.svg)](https://github.com/FatjonHani/ustp-cicd-ws2026/actions/workflows/spellcheck.yml)
 
 A browser-playable Tetris game built with TypeScript and Vite, used as the sample project for the USTP continuous integration and continuous delivery assignment.
 
@@ -40,6 +41,7 @@ The game logic lives in `src/game-logic.ts` and is covered by the unit tests in 
 | `build` | Pull requests and pushes to `main` | Builds the app, uploads the build artifacts and runs the tests on Ubuntu and Windows |
 | `publish` | Manual | Reuses the build workflow and deploys its artifacts to GitHub Pages |
 | `release` | Tags like `v1.0.0` | Reuses the build workflow and publishes a GitHub release with the artifacts |
+| `spellcheck` | Pull requests | Checks all Markdown files for spelling mistakes (technical terms are listed in `cspell.json`) |
 
 Dependencies are kept up to date by Dependabot with one combined pull request per week.
 
