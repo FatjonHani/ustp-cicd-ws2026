@@ -1,0 +1,16 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "ignorePaths": ["node_modules/**", "dist/**", "coverage/**", "package-lock.json"],
+  "words": [
+    "cicd",
+    "codeowners",
+    "dependabot",
+    "fatjonhani",
+    "tetris",
+    "ustp",
+    "vite",
+    "vitest",
+    "vscode"
+  ]
+}
